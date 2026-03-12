@@ -71,6 +71,7 @@ collaborate effectively with each other and with users.
 - [GrowthLoop](https://growthloop.com)
 - [Guru](http://www.getguru.com)
 - [Harness](https://harness.io)
+- [HIPAA Agent](https://hipaaagent.ai)
 - [HCLTech](https://www.hcltech.com)
 - [Headwaters](https://www.headwaters.co.jp)
 - [Hellotars](https://hellotars.com)
